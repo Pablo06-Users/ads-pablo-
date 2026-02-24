@@ -1,0 +1,54 @@
+body{
+background-color: black;
+color: aliceblue;
+}
+
+header{
+    text-align: center;
+}
+
+.noticia-principal{
+
+background-color: rgb(211, 0, 0);
+border: 10px;
+padding: 20px;
+margin: 10px;
+
+}
+
+img{
+    max-width: 70%;
+    border: 20%;
+
+}
+
+nav{
+    display: flex;
+    background-color: aliceblue;
+
+
+}
+
+ nav ul{
+
+
+ }
+
+nav li{
+margin: 20px;
+width: 15%;
+text-align: center;
+
+}
+
+nav a{
+    color: aqua;
+    text-decoration: none;
+    font-size: 14px;
+
+
+}
+nav a:hover{
+    color: black;
+    text-decoration: underline;
+}
